@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>myTunes</title>
+    <link rel="stylesheet" type="text/css" href="src/css/index.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="logo">myTunes</div>
+        <div class="menu">
+            <a href="#">Overview</a>
+            <a href="#">Music</a>
+            <a href="#">Video</a>
+            <a href="#">Gift Cards</a>
+            <button onclick="openModal()">Account</button>
+        </div>
+    </div>
+
+    <!-- Login/Signup Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+
+            <!-- Login Form -->
+            <div id="loginForm">
+                <h2>Login to myTunes</h2>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                </div>
+                <button class="submit-btn" onclick="handleLogin()">Login</button>
+                <div class="toggle-form">
+                    Don't have an account? <a onclick="showSignup()">Sign Up</a>
+                </div>
+            </div>
+
+            <!-- Signup Form -->
+            <div id="signupForm" style="display: none;">
+                <h2>Create Account</h2>
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" id="signupName" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" id="signupEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="signupPassword" placeholder="Create a password" required>
+                </div>
+                <button class="submit-btn" onclick="handleSignup()">Create Account</button>
+                <div class="toggle-form">
+                    Already have an account? <a onclick="showLogin()">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="hero-text">
+            <h1>myTunes</h1>
+            <p class="tagline">Your music, movies, and TV shows take center stage.</p>
+            <p class="desc">
+                myTunes is the best way to organize and enjoy the music, movies,
+                and TV shows you already have — and shop for the ones you want.
+            </p>
+        </div>
+    </div>
+    <div class="music">
+        <h2>🎵 Music</h2>
+        <h3>45 million songs. Zero ads.</h3>
+        <p>
+            Stream over 45 million songs, ad-free. Or download albums and tracks
+            to listen offline. All the music in your personal myTunes library.
+        </p>
+        <button onclick="openModal()">Start Your Trial Now</button>
+        <p class="small-text">
+            Orange Music is available in myTunes, and for iOS and Android devices.
+        </p>
+    </div>
+    <div class="devices">
+        <img src="src/imgs/ipad-iphone.png" alt="Devices Image">
+    </div>
+    <div class="movie">
+        <h2>The movie and TV collection you always wished for. Granted.</h2>
+        <p>
+            With over 100,000 movies and TV shows to choose from, there's always
+            something great to watch on myTunes.
+        </p>
+        <button class="read">Read More</button>
+    </div>
+    <div class="laptop-section">
+        <img src="src/imgs/image2.jpeg" class="laptop-img">
+    </div>
+    <div class="concert">
+        <h2>A world of entertainment. Available wherever you are.</h2>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem veniam nobis,
+            nisi ut expedita, doloribus reprehenderit explicabo non velit repellat alias saepe
+            inventore repellendus? Molestias suscipit eos tempora? Quaerat cumque in veritatis
+            impedit dolorum sapiente recusandae minima quo aperiam quam, excepturi quasi totam ad
+            quos? Ipsum laudantium soluta delectus!
+        </p>
+    </div>
+    <div class="gift">
+        <div class="gift-img">
+            <img src="src/imgs/image4.jpeg">
+        </div>
+
+        <div class="gift-text">
+            <h2>Gift Cards</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque expedita tempore
+                quasi omnis a aut et totam illo fuga accusamus dolorem eum, harum consectetur.
+            </p>
+            <p>Already have an Orange MyTunes Music Gift Card?</p>
+            <hr>
+            <button>Redeem</button>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-col">
+            <h4>Shop & Learn</h4>
+            <p><a href="">Music</a></p>
+            <p><a href="">Movies</a></p>
+            <p><a href="">Shows</a></p>
+            <p><a href="">Apps</a></p>
+            <p><a href="">Gift Cards</a></p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Orange Store</h4>
+            <p><a href="">Find a Store</a></p>
+            <p><a href="">Today at Orange</a></p>
+            <p><a href="">Financing</a></p>
+            <p><a href="">Order Status</a></p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Education & Business</h4>
+            <p><a href="">Orange & Education</a></p>
+            <p><a href="">Shop for College</a></p>
+            <p><a href="">Orange & Business</a></p>
+            <p><a href="">Shop for Business</a></p>
+            <p><a href="">Jobs</a></p>
+        </div>
+
+        <div class="footer-col">
+            <h4>About Orange</h4>
+            <p><a href="">Newsroom</a></p>
+            <p><a href="">Orange Leadership</a></p>
+            <p><a href="">Investors</a></p>
+            <p><a href="">Events</a></p>
+            <p><a href="">Contact Orange</a></p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        Copyright © 2025 Team SoundByte. All rights reserved.
+    </div>
+    <script src="src/js/index.js"></script>
+</body>
+
+</html>
